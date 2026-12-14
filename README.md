@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="MANUELDEV — desarrollador de software en Colombia; el editor muestra código de Python escribiéndose y borrándose." width="100%" />
+  <img src="assets/profile-banner.svg" alt="MANUELDEV — desarrollador de software enfocado en Backend; banner animado con editor de código." width="100%" />
 </div>
 
 <p align="center">
@@ -75,23 +75,23 @@ También construyo interfaces web. Me interesa cuidar el producto completo: desd
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/joker627/lectorkami"><img src="assets/lectorkami.svg" alt="Lectorkami, plataforma para leer cómics y mangas" width="100%" /></a>
+      <a href="https://github.com/jmanueldev404/lectorkami"><img src="assets/lectorkami.svg" alt="Lectorkami, plataforma para leer cómics y mangas" width="100%" /></a>
       <sub>01 / LECTURA DIGITAL</sub>
-      <h3><a href="https://github.com/joker627/yumezone">Lectorkami ↗</a></h3>
+      <h3><a href="https://github.com/jmanueldev404/lectorkami">Lectorkami ↗</a></h3>
       <p>Un espacio para descubrir y leer cómics y mangas digitales con una experiencia inspirada en el formato webtoon.</p>
       <sub>PRODUCTO · CONTENIDO · LECTURA</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/joker627/uparshop"><img src="assets/uparshop.svg" alt="Ilustración de UparShop: carrito y hardware" width="100%" /></a>
+      <a href="https://github.com/jmanueldev404/uparshop"><img src="assets/uparshop.svg" alt="Ilustración de UparShop: carrito y hardware" width="100%" /></a>
       <sub>02 / COMERCIO ELECTRÓNICO</sub>
-      <h3><a href="https://github.com/joker627/uparshop">UparShop ↗</a></h3>
+      <h3><a href="https://github.com/jmanueldev404/uparshop">UparShop ↗</a></h3>
       <p>Una tienda en línea enfocada en la comercialización y gestión de componentes de hardware tecnológico.</p>
       <sub>ECOMMERCE · HARDWARE · GESTIÓN</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/joker627/vota-sena"><img src="assets/votasena.svg" alt="Ilustración de VotaSENA: votación confirmada" width="100%" /></a>
+      <a href="https://github.com/jmanueldev404/vota-sena"><img src="assets/votasena.svg" alt="Ilustración de VotaSENA: votación confirmada" width="100%" /></a>
       <sub>03 / PARTICIPACIÓN ESTUDIANTIL</sub>
-      <h3><a href="https://github.com/joker627/vota-sena">VotaSENA ↗</a></h3>
+      <h3><a href="https://github.com/jmanueldev404/vota-sena">VotaSENA ↗</a></h3>
       <p>Un sistema de votación y plataforma de campaña para la representación estudiantil del SENA.</p>
       <sub>VOTACIÓN · CAMPAÑA · SENA</sub>
     </td>
@@ -123,12 +123,12 @@ También construyo interfaces web. Me interesa cuidar el producto completo: desd
 <p><img src="assets/section-activity.svg" width="100%" alt="05 / Actividad pública · Construyendo, commit a commit" /></p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=joker627&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0B100E&title_color=B7F274&icon_color=00E99A&text_color=D5E6DE&rank_icon=github" height="165" alt="Resumen de actividad pública en GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joker627&layout=compact&hide_border=true&bg_color=0B100E&title_color=B7F274&text_color=D5E6DE" height="165" alt="Lenguajes presentes en mis repositorios públicos" />
+  <img src="https://github-readme-stats.vercel.app/api?username=jmanueldev404&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0B100E&title_color=B7F274&icon_color=00E99A&text_color=D5E6DE&rank_icon=github" height="165" alt="Resumen de actividad pública en GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jmanueldev404&layout=compact&hide_border=true&bg_color=0B100E&title_color=B7F274&text_color=D5E6DE" height="165" alt="Lenguajes presentes en mis repositorios públicos" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=joker627&bg_color=0B100E&color=D5E6DE&line=B7F274&point=00E99A&area=true&area_color=00E99A&hide_border=true" width="100%" alt="Gráfico de contribuciones públicas de GitHub" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jmanueldev404&bg_color=0B100E&color=D5E6DE&line=B7F274&point=00E99A&area=true&area_color=00E99A&hide_border=true" width="100%" alt="Gráfico de contribuciones públicas de GitHub" />
 </p>
 
 <br />
@@ -140,11 +140,11 @@ También construyo interfaces web. Me interesa cuidar el producto completo: desd
 <p>Estoy abierto a conversar sobre proyectos, desarrollo de software y nuevas oportunidades.</p>
 
 <p align="center">
-  <a href="mailto:jorgemanuelsantanablanco2@gmail.com"><img src="assets/icon-email.svg" width="20" height="20" alt="" /> EMAIL ↗</a>
+  <a href="mailto:jmanueldev404@gmail.com"><img src="assets/icon-email.svg" width="20" height="20" alt="" /> EMAIL ↗</a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/manuel-div"><img src="assets/icon-linkedin.svg" width="20" height="20" alt="" /> LINKEDIN ↗</a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/joker627"><img src="assets/icon-github.svg" width="20" height="20" alt="" /> GITHUB ↗</a>
+  <a href="https://github.com/jmanueldev404"><img src="assets/icon-github.svg" width="20" height="20" alt="" /> GITHUB ↗</a>
 </p>
 
 <br />

@@ -1,129 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
   <defs>
-    
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0A0E17" />
-      <stop offset="50%" stop-color="#0E1624" />
-      <stop offset="100%" stop-color="#070A10" />
+    <linearGradient id="lk-bg" x1="0" y1="0" x2="640" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D12"/>
+      <stop offset="55%" stop-color="#0E151E"/>
+      <stop offset="100%" stop-color="#0B1317"/>
     </linearGradient>
-
-    
-    <radialGradient id="spiritGlow" cx="50%" cy="48%" r="42%">
-      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.28" />
-      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.10" />
-      <stop offset="100%" stop-color="#0A0E17" stop-opacity="0" />
+    <radialGradient id="lk-glow" cx="0" cy="0" r="1" gradientTransform="translate(320 144) rotate(90) scale(110 175)" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#A78BFA" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#090D12" stop-opacity="0"/>
     </radialGradient>
-
-    
-    <linearGradient id="toriiGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#2DD4BF" />
-      <stop offset="55%" stop-color="#14B8A6" />
-      <stop offset="100%" stop-color="#0F766E" />
+    <linearGradient id="lk-torii" x1="220" y1="68" x2="420" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#0F766E"/>
     </linearGradient>
-
-    
-    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FEF08A" />
-      <stop offset="50%" stop-color="#FBBF24" />
-      <stop offset="100%" stop-color="#D97706" />
+    <linearGradient id="lk-gold" x1="240" y1="68" x2="400" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
     </linearGradient>
-
-    
-    <linearGradient id="pageGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E2E8F0" />
-      <stop offset="48%" stop-color="#F8FAFC" />
-      <stop offset="50%" stop-color="#CBD5E1" />
-      <stop offset="52%" stop-color="#F8FAFC" />
-      <stop offset="100%" stop-color="#E2E8F0" />
-    </linearGradient>
-
-    
-    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="4" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
+    <pattern id="lk-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="0.8" fill="#5EEAD4" fill-opacity="0.1"/>
+    </pattern>
+    <clipPath id="lk-clip">
+      <rect width="640" height="300" rx="20"/>
+    </clipPath>
   </defs>
 
-  
-  <rect width="640" height="300" rx="22" fill="url(#bgGrad)" />
-  <rect x="1" y="1" width="638" height="298" rx="21" fill="none" stroke="#1E293B" stroke-width="1.5" />
+  <g clip-path="url(#lk-clip)">
+    <rect width="640" height="300" fill="url(#lk-bg)"/>
+    <rect width="640" height="300" fill="url(#lk-grid)"/>
+    <rect width="640" height="300" fill="url(#lk-glow)"/>
 
-  
-  <circle cx="320" cy="145" r="145" fill="url(#spiritGlow)" />
+    <!-- Top Metadata Bar -->
+    <rect x="24" y="20" width="128" height="24" rx="12" fill="#101D24" stroke="#23484E"/>
+    <circle cx="37" cy="32" r="3" fill="#2DD4BF"/>
+    <text x="48" y="36" fill="#A5F3FC" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="10" font-weight="600" letter-spacing="1">01 · LECTURA</text>
 
-  
-  <circle cx="115" cy="68" r="2.2" fill="#2DD4BF" opacity="0.8" />
-  <circle cx="528" cy="78" r="2.5" fill="#FBBF24" opacity="0.85" />
-  <circle cx="152" cy="212" r="1.8" fill="#8B5CF6" opacity="0.75" />
-  <circle cx="496" cy="224" r="2.2" fill="#2DD4BF" opacity="0.75" />
-  <circle cx="205" cy="110" r="1.5" fill="#F8FAFC" opacity="0.5" />
-  <circle cx="442" cy="128" r="1.5" fill="#F8FAFC" opacity="0.5" />
+    <circle cx="592" cy="32" r="3" fill="#2DD4BF" fill-opacity="0.7"/>
+    <circle cx="604" cy="32" r="3" fill="#A78BFA" fill-opacity="0.7"/>
+    <circle cx="616" cy="32" r="3" fill="#FBBF24" fill-opacity="0.7"/>
 
-  
-  
-  
-  <g filter="url(#glow)">
-    
-    <polygon points="246,84 264,84 260,236 242,236" fill="url(#toriiGrad)" />
-    <polygon points="376,84 394,84 398,236 380,236" fill="url(#toriiGrad)" />
+    <!-- Stylized Torii Gate Backdrop -->
+    <g opacity="0.92">
+      <!-- Pillars -->
+      <path d="M236 88h16l-4 134h-16l4-134Z" fill="url(#lk-torii)"/>
+      <path d="M388 88h16l4 134h-16l-4-134Z" fill="url(#lk-torii)"/>
+      <!-- Pillar bases -->
+      <rect x="228" y="216" width="24" height="8" rx="2" fill="#0F766E" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+      <rect x="388" y="216" width="24" height="8" rx="2" fill="#0F766E" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+      <!-- Lower beam -->
+      <rect x="218" y="106" width="204" height="9" rx="3" fill="url(#lk-torii)"/>
+      <!-- Upper curved roof -->
+      <path d="M196 72Q320 88 444 72L436 88Q320 100 204 88Z" fill="url(#lk-torii)"/>
+      <path d="M196 72Q320 88 444 72" stroke="url(#lk-gold)" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Center tablet -->
+      <rect x="310" y="84" width="20" height="26" rx="3" fill="#0A1018" stroke="url(#lk-gold)" stroke-width="1.6"/>
+      <circle cx="320" cy="97" r="3.2" fill="#FBBF24"/>
+    </g>
 
-    
-    <rect x="238" y="226" width="26" height="10" rx="2" fill="#0F766E" stroke="#FBBF24" stroke-width="1" />
-    <rect x="376" y="226" width="26" height="10" rx="2" fill="#0F766E" stroke="#FBBF24" stroke-width="1" />
+    <!-- Webtoon / Manga Vertical Reader Card Foreground -->
+    <g transform="translate(262 118)">
+      <rect width="116" height="114" rx="10" fill="#0D1520" stroke="#5EEAD4" stroke-opacity="0.55" stroke-width="1.4"/>
+      <!-- Panel 1 -->
+      <rect x="10" y="10" width="96" height="36" rx="5" fill="#132533" stroke="#2DD4BF" stroke-opacity="0.35"/>
+      <circle cx="30" cy="28" r="9" fill="#2DD4BF" fill-opacity="0.28"/>
+      <path d="M46 23h44M46 31h32" stroke="#BAE6FD" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Panel 2 -->
+      <rect x="10" y="52" width="45" height="36" rx="5" fill="#1B1933" stroke="#A78BFA" stroke-opacity="0.45"/>
+      <path d="M22 72l10-11 10 11" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Panel 3 -->
+      <rect x="61" y="52" width="45" height="36" rx="5" fill="#16232E" stroke="#FBBF24" stroke-opacity="0.4"/>
+      <path d="M71 66h25M71 74h17" stroke="#FDE68A" stroke-opacity="0.65" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Scroll progress bar -->
+      <rect x="10" y="96" width="96" height="6" rx="3" fill="#182734"/>
+      <rect x="10" y="96" width="54" height="6" rx="3" fill="#2DD4BF">
+        <animate attributeName="width" values="36;74;36" dur="4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
 
-    
-    <rect x="228" y="106" width="184" height="11" rx="2" fill="url(#toriiGrad)" />
+    <!-- Ambient Spirit Motes -->
+    <circle cx="152" cy="112" r="3" fill="#2DD4BF" fill-opacity="0.7">
+      <animate attributeName="opacity" values="0.7;0.2;0.7" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="496" cy="126" r="3" fill="#FBBF24" fill-opacity="0.75">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="176" cy="196" r="2.2" fill="#A78BFA" fill-opacity="0.7"/>
+    <circle cx="468" cy="192" r="2.5" fill="#5EEAD4" fill-opacity="0.65"/>
 
-    
-    <rect x="311" y="79" width="18" height="28" rx="2" fill="#0A0E17" stroke="url(#goldGrad)" stroke-width="2" />
-    <circle cx="320" cy="93" r="3" fill="#FBBF24" />
-
-    
-    <path d="M 206 66 Q 320 82 434 66 L 426 84 Q 320 96 214 84 Z" fill="url(#toriiGrad)" />
-    
-    <path d="M 206 66 Q 320 82 434 66" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" />
+    <!-- Bottom Card Footer -->
+    <path d="M24 248h592" stroke="#2DD4BF" stroke-opacity="0.16"/>
+    <text x="24" y="276" fill="#F0FDFA" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2.8">LECTORKAMI</text>
+    <rect x="514" y="259" width="102" height="22" rx="6" fill="#112228" stroke="#264D52"/>
+    <text x="565" y="273.5" fill="#5EEAD4" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="9.5" font-weight="600" text-anchor="middle" letter-spacing="0.8">WEBTOON UI</text>
   </g>
 
-  
-  
-  
-  <g transform="translate(0, 8)">
-    
-    <path d="M 254 134 L 320 144 L 386 134 L 390 212 Q 355 204 320 216 Q 285 204 250 212 Z" fill="#0F172A" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linejoin="round" />
-
-    
-    <path d="M 258 130 Q 289 126 320 138 Q 351 126 382 130 L 384 205 Q 352 197 320 209 Q 288 197 256 205 Z" fill="url(#pageGrad)" />
-
-    
-    <line x1="320" y1="138" x2="320" y2="209" stroke="#94A3B8" stroke-width="1.8" />
-
-    
-    <rect x="268" y="142" width="42" height="24" rx="2" fill="#14B8A6" opacity="0.22" stroke="#0F766E" stroke-width="1" />
-    <line x1="268" y1="173" x2="306" y2="173" stroke="#64748B" stroke-width="2.2" stroke-linecap="round" />
-    <line x1="268" y1="180" x2="298" y2="180" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" />
-    <line x1="268" y1="187" x2="308" y2="187" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" />
-
-    
-    <rect x="330" y="142" width="42" height="24" rx="2" fill="#8B5CF6" opacity="0.20" stroke="#6D28D9" stroke-width="1" />
-    <line x1="330" y1="173" x2="370" y2="173" stroke="#64748B" stroke-width="2.2" stroke-linecap="round" />
-    <line x1="330" y1="180" x2="362" y2="180" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" />
-    <line x1="330" y1="187" x2="372" y2="187" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" />
-  </g>
-
-  
-  
-  
-  <g filter="url(#glow)">
-    <path d="M 320 116 C 328 128, 336 136, 333 147 C 331 154, 326 158, 320 158 C 314 158, 309 154, 307 147 C 304 136, 312 128, 320 116 Z" fill="url(#goldGrad)" />
-    <path d="M 320 130 C 324 137, 327 142, 325 148 C 324 152, 322 154, 320 154 C 318 154, 316 152, 315 148 C 313 142, 316 137, 320 130 Z" fill="#FFFBEB" />
-  </g>
-
-  
-  <path d="M 392 124 L 395 132 L 403 135 L 395 138 L 392 146 L 389 138 L 381 135 L 389 132 Z" fill="#FBBF24" opacity="0.9" />
-
-  
-  <line x1="210" y1="262" x2="430" y2="262" stroke="url(#toriiGrad)" stroke-width="2" stroke-linecap="round" opacity="0.65" />
+  <rect x="0.75" y="0.75" width="638.5" height="298.5" rx="19.25" stroke="#1E353D" stroke-width="1.5"/>
 </svg>

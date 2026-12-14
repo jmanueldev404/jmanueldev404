@@ -1,4 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 56 56" fill="none">
-  <path d="m19 15-12 13 12 13M37 15l12 13-12 13" stroke="#B7F274" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="38" stroke-dashoffset="38"><animate attributeName="stroke-dashoffset" from="38" to="0" dur="1.1s" repeatCount="indefinite"/></path>
-  <path d="M32 12 24 44" stroke="#8DE6B1" stroke-width="2" stroke-linecap="round" stroke-dasharray="34" stroke-dashoffset="34"><animate attributeName="stroke-dashoffset" from="34" to="0" dur="1.1s" begin=".25s" repeatCount="indefinite"/></path>
+  <rect x="2" y="2" width="52" height="52" rx="14" fill="#0D1712" stroke="#284434" stroke-width="1.5"/>
+  <path d="M21 20l-8 8 8 8M35 20l8 8-8 8" stroke="#B7F274" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31 17l-6 22" stroke="#00E99A" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="43" cy="13" r="2.5" fill="#00E99A">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
 </svg>

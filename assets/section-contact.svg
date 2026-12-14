@@ -1,7 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="94" viewBox="0 0 900 94" fill="none">
-  <defs><linearGradient id="b" x1="0" y1="0" x2="900" y2="94" gradientUnits="userSpaceOnUse"><stop stop-color="#101719"/><stop offset="1" stop-color="#122527"/></linearGradient><linearGradient id="a" x1="65" y1="0" x2="810" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#81EBD3"/><stop offset="1" stop-color="#A4E7FF"/></linearGradient></defs>
-  <rect width="900" height="94" rx="13" fill="url(#b)"/><rect x=".5" y=".5" width="899" height="93" rx="12.5" stroke="#DDF5E0" stroke-opacity=".1"/>
-  <text x="28" y="57" fill="#81EBD3" font-family="monospace" font-size="13" letter-spacing="2">06</text><path d="M67 26v42" stroke="#81EBD3" stroke-opacity=".5"/>
-  <text x="91" y="40" fill="#8F9E91" font-family="monospace" font-size="9" letter-spacing="2.5">EL SIGUIENTE PASO</text><text x="91" y="65" fill="#EEF4EF" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600">Hablemos de lo que podemos construir</text>
-  <path d="M688 47h170" stroke="#81EBD3" stroke-opacity=".17"/><path d="M688 47h36" stroke="url(#a)" stroke-width="2"><animate attributeName="d" values="M688 47h36;M822 47h36;M688 47h36" dur="4.2s" repeatCount="indefinite"/></path>
+  <defs>
+    <linearGradient id="s6-bg" x1="0" y1="0" x2="900" y2="94" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A1214"/>
+      <stop offset="100%" stop-color="#102226"/>
+    </linearGradient>
+    <linearGradient id="s6-acc" x1="650" y1="47" x2="862" y2="47" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <pattern id="s6-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="0.7" fill="#2DD4BF" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="94" rx="14" fill="url(#s6-bg)"/>
+  <rect x="610" y="0" width="290" height="94" rx="14" fill="url(#s6-dots)" opacity="0.7"/>
+  <rect x="0.75" y="0.75" width="898.5" height="92.5" rx="13.25" stroke="#223D42" stroke-width="1.5"/>
+  <rect x="22" y="21" width="50" height="52" rx="12" fill="#0F2024" stroke="#2DD4BF" stroke-opacity="0.45"/>
+  <text x="47" y="52" fill="#99F6E4" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="14" font-weight="700" text-anchor="middle">06</text>
+  <text x="92" y="38" fill="#89A8AC" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="10" font-weight="600" letter-spacing="2.2">EL SIGUIENTE PASO</text>
+  <text x="92" y="66" fill="#EFF8FA" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="21" font-weight="700">Hablemos de lo que podemos construir</text>
+  <path d="M652 47h206" stroke="#2DD4BF" stroke-opacity="0.18" stroke-width="1.5"/>
+  <circle cx="652" cy="47" r="3" fill="#2DD4BF" fill-opacity="0.5"/>
+  <circle cx="755" cy="47" r="3" fill="#38BDF8" fill-opacity="0.4"/>
+  <circle cx="858" cy="47" r="4" fill="#7DD3FC">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="652" y="45.5" width="44" height="3" rx="1.5" fill="url(#s6-acc)">
+    <animate attributeName="x" values="652;814;652" dur="3.9s" repeatCount="indefinite"/>
+  </rect>
 </svg>

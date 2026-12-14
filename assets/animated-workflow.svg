@@ -1,10 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" fill="none">
-  <defs><linearGradient id="trail" x1="170" y1="64" x2="1030" y2="64" gradientUnits="userSpaceOnUse"><stop stop-color="#B7F274"/><stop offset="1" stop-color="#00E99A"/></linearGradient></defs>
-  <path d="M150 64h900" stroke="#D8E8D8" stroke-opacity=".12" stroke-width="1"/>
-  <path d="M150 64h900" stroke="url(#trail)" stroke-opacity=".45" stroke-width="1" stroke-dasharray="4 13"/>
-  <circle cx="150" cy="64" r="23" fill="#111914" stroke="#B7F274" stroke-opacity=".5"/><circle cx="600" cy="64" r="23" fill="#111914" stroke="#B7F274" stroke-opacity=".5"/><circle cx="1050" cy="64" r="23" fill="#111914" stroke="#B7F274" stroke-opacity=".5"/>
-  <text x="150" y="69" fill="#D5F995" font-family="monospace" font-size="13" text-anchor="middle">01</text><text x="600" y="69" fill="#D5F995" font-family="monospace" font-size="13" text-anchor="middle">02</text><text x="1050" y="69" fill="#D5F995" font-family="monospace" font-size="13" text-anchor="middle">03</text>
-  <text x="150" y="111" fill="#A6B4A8" font-family="monospace" font-size="9" letter-spacing="2" text-anchor="middle">ENTENDER</text><text x="600" y="111" fill="#A6B4A8" font-family="monospace" font-size="9" letter-spacing="2" text-anchor="middle">DISEÑAR</text><text x="1050" y="111" fill="#A6B4A8" font-family="monospace" font-size="9" letter-spacing="2" text-anchor="middle">CONSTRUIR</text>
-  <circle r="4" fill="#E2FFB2"><animateMotion dur="5s" repeatCount="indefinite" path="M150 64H1050"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="5s" repeatCount="indefinite"/></circle>
-  <circle r="2" fill="#00E99A" opacity=".7"><animateMotion dur="5s" begin=".22s" repeatCount="indefinite" path="M150 64H1050"/></circle>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="148" viewBox="0 0 1200 148" fill="none">
+  <defs>
+    <linearGradient id="wf-bg" x1="0" y1="0" x2="1200" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09100C"/>
+      <stop offset="50%" stop-color="#0D1611"/>
+      <stop offset="100%" stop-color="#09100C"/>
+    </linearGradient>
+    <linearGradient id="wf-line" x1="310" y1="74" x2="890" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B7F274"/>
+      <stop offset="50%" stop-color="#00E99A"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="wf-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.8" fill="#B7F274" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="148" rx="16" fill="url(#wf-bg)"/>
+  <rect width="1200" height="148" rx="16" fill="url(#wf-dots)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="146.5" rx="15.25" stroke="#22352A" stroke-width="1.5"/>
+
+  <!-- Pipeline conduits -->
+  <path d="M356 74h108" stroke="#273F31" stroke-width="2"/>
+  <path d="M736 74h108" stroke="#273F31" stroke-width="2"/>
+  <path d="M356 74h108" stroke="url(#wf-line)" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="4 7"/>
+  <path d="M736 74h108" stroke="url(#wf-line)" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="4 7"/>
+
+  <!-- Flowing data packets -->
+  <circle r="3.5" fill="#D5F995">
+    <animateMotion dur="2.6s" repeatCount="indefinite" path="M356 74H464"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="3.5" fill="#38BDF8">
+    <animateMotion dur="2.6s" begin="1.3s" repeatCount="indefinite" path="M736 74H844"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 01: ENTENDER -->
+  <g transform="translate(36 28)">
+    <rect width="320" height="92" rx="12" fill="#0E1813" stroke="#284233" stroke-width="1.2"/>
+    <rect x="18" y="22" width="48" height="48" rx="11" fill="#13241B" stroke="#B7F274" stroke-opacity="0.45"/>
+    <text x="42" y="51" fill="#D5F995" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="14" font-weight="700" text-anchor="middle">01</text>
+    <text x="82" y="40" fill="#B7F274" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">ENTENDER</text>
+    <text x="82" y="61" fill="#EAF4EC" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="600">Problema y requisitos</text>
+    <circle cx="298" cy="24" r="3" fill="#B7F274">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Node 02: DISEÑAR -->
+  <g transform="translate(440 28)">
+    <rect width="320" height="92" rx="12" fill="#0E1813" stroke="#26433A" stroke-width="1.2"/>
+    <rect x="18" y="22" width="48" height="48" rx="11" fill="#11241E" stroke="#00E99A" stroke-opacity="0.45"/>
+    <text x="42" y="51" fill="#68F2BC" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="14" font-weight="700" text-anchor="middle">02</text>
+    <text x="82" y="40" fill="#00E99A" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">DISEÑAR</text>
+    <text x="82" y="61" fill="#EAF4EC" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="600">Datos y arquitectura</text>
+    <circle cx="298" cy="24" r="3" fill="#00E99A">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Node 03: CONSTRUIR -->
+  <g transform="translate(844 28)">
+    <rect width="320" height="92" rx="12" fill="#0E1813" stroke="#243D4B" stroke-width="1.2"/>
+    <rect x="18" y="22" width="48" height="48" rx="11" fill="#102029" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="42" y="51" fill="#7DD3FC" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="14" font-weight="700" text-anchor="middle">03</text>
+    <text x="82" y="40" fill="#38BDF8" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">CONSTRUIR</text>
+    <text x="82" y="61" fill="#EAF4EC" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="600">API, código e interfaz</text>
+    <circle cx="298" cy="24" r="3" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
 </svg>

@@ -1,4 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 56 56" fill="none">
-  <ellipse cx="28" cy="14" rx="17" ry="7" stroke="#B7F274" stroke-width="2"/><path d="M11 14v27c0 4 8 7 17 7s17-3 17-7V14" stroke="#8DE6B1" stroke-width="2"/><path d="M11 24c0 4 8 7 17 7s17-3 17-7M11 34c0 4 8 7 17 7s17-3 17-7" stroke="#B7F274" stroke-width="1.7" stroke-opacity=".7"/>
-  <ellipse cx="28" cy="14" rx="17" ry="7" stroke="#D5F995" stroke-width="2" stroke-dasharray="10 26" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 28 14" to="360 28 14" dur="4s" repeatCount="indefinite"/></ellipse>
+  <rect x="2" y="2" width="52" height="52" rx="14" fill="#0D1712" stroke="#284434" stroke-width="1.5"/>
+  <ellipse cx="28" cy="17" rx="13" ry="5" stroke="#B7F274" stroke-width="2.2"/>
+  <path d="M15 17v21c0 2.8 5.8 5 13 5s13-2.2 13-5V17" stroke="#00E99A" stroke-width="2.2"/>
+  <path d="M15 27.5c0 2.8 5.8 5 13 5s13-2.2 13-5" stroke="#B7F274" stroke-opacity="0.7" stroke-width="1.8"/>
+  <ellipse cx="28" cy="17" rx="13" ry="5" stroke="#D5F995" stroke-width="2.2" stroke-dasharray="8 22" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 28 17" to="360 28 17" dur="4.5s" repeatCount="indefinite"/>
+  </ellipse>
 </svg>

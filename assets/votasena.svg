@@ -1,21 +1,81 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#11180F"/><stop offset="1" stop-color="#1D2B19"/></linearGradient>
-    <linearGradient id="lime" x1="210" y1="45" x2="438" y2="245" gradientUnits="userSpaceOnUse"><stop stop-color="#D5F58B"/><stop offset="1" stop-color="#65D69B"/></linearGradient>
-    <filter id="glow" x="166" y="22" width="310" height="270" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="22"/></filter>
+    <linearGradient id="vs-bg" x1="0" y1="0" x2="640" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09100B"/>
+      <stop offset="55%" stop-color="#0E1911"/>
+      <stop offset="100%" stop-color="#122417"/>
+    </linearGradient>
+    <radialGradient id="vs-glow" cx="0" cy="0" r="1" gradientTransform="translate(320 144) rotate(90) scale(110 185)" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B7F274" stop-opacity="0.2"/>
+      <stop offset="55%" stop-color="#00E99A" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#09100B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vs-lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D5F995"/>
+      <stop offset="100%" stop-color="#00E99A"/>
+    </linearGradient>
+    <pattern id="vs-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="0.8" fill="#B7F274" fill-opacity="0.1"/>
+    </pattern>
+    <clipPath id="vs-clip">
+      <rect width="640" height="300" rx="20"/>
+    </clipPath>
   </defs>
-  <rect width="640" height="300" rx="22" fill="url(#bg)"/>
-  <circle cx="321" cy="147" r="96" fill="#9DE66D" fill-opacity=".16" filter="url(#glow)"/>
-  <path d="M76 76h106M458 76h106M91 220h92m284 0h82" stroke="#C5E7AB" stroke-opacity=".13"/>
-  <g transform="translate(224 40)">
-    <path d="M22 21h148v177H22z" rx="12" fill="#182719" stroke="#A7DB8A" stroke-opacity=".82" stroke-width="2"/>
-    <path d="M22 43h148" stroke="#A7DB8A" stroke-opacity=".4"/>
-    <circle cx="36" cy="32" r="3" fill="#B7F487"/><circle cx="47" cy="32" r="3" fill="#B7F487" fill-opacity=".5"/>
-    <rect x="48" y="67" width="96" height="84" rx="8" fill="#213A22" stroke="#8ACE78" stroke-opacity=".62"/>
-    <path d="m72 109 15 15 34-39" stroke="url(#lime)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M55 166h82" stroke="#D5EBCB" stroke-opacity=".65" stroke-width="4" stroke-linecap="round"/>
-    <path d="M74 183h44" stroke="#D5EBCB" stroke-opacity=".32" stroke-width="3" stroke-linecap="round"/>
-    <path d="m179 87 8 8-8 8-8-8 8-8Z" fill="#CFF88B"/><circle cx="14" cy="155" r="4" fill="#CFF88B"/>
+
+  <g clip-path="url(#vs-clip)">
+    <rect width="640" height="300" fill="url(#vs-bg)"/>
+    <rect width="640" height="300" fill="url(#vs-grid)"/>
+    <rect width="640" height="300" fill="url(#vs-glow)"/>
+
+    <!-- Top Metadata Bar -->
+    <rect x="24" y="20" width="136" height="24" rx="12" fill="#101F14" stroke="#2B4E34"/>
+    <circle cx="37" cy="32" r="3" fill="#B7F274"/>
+    <text x="48" y="36" fill="#DCFCE7" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="10" font-weight="600" letter-spacing="1">03 · VOTACIÓN</text>
+
+    <circle cx="592" cy="32" r="3" fill="#B7F274" fill-opacity="0.75"/>
+    <circle cx="604" cy="32" r="3" fill="#00E99A" fill-opacity="0.75"/>
+    <circle cx="616" cy="32" r="3" fill="#4ADE80" fill-opacity="0.75"/>
+
+    <!-- Background decorative tally lines -->
+    <path d="M108 122h56M108 164h40M476 122h56M492 164h40" stroke="#B7F274" stroke-opacity="0.18" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Back Card: Live Ballot Tally Bars -->
+    <g transform="translate(174 82)">
+      <rect width="176" height="134" rx="14" fill="#0F1C13" stroke="#2D5037" stroke-width="1.4"/>
+      <text x="16" y="26" fill="#9BC3A4" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="9.5" font-weight="600" letter-spacing="1">CONTEO EN VIVO</text>
+      <!-- Candidate 1 bar -->
+      <rect x="16" y="42" width="144" height="32" rx="7" fill="#15281B" stroke="#B7F274" stroke-opacity="0.45"/>
+      <rect x="22" y="50" width="96" height="7" rx="3.5" fill="url(#vs-lime)">
+        <animate attributeName="width" values="92;104;92" dur="3.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="22" y="61" width="54" height="5" rx="2.5" fill="#86EFAC" fill-opacity="0.45"/>
+      <!-- Candidate 2 bar -->
+      <rect x="16" y="84" width="144" height="32" rx="7" fill="#132218"/>
+      <rect x="22" y="92" width="64" height="7" rx="3.5" fill="#4ADE80" fill-opacity="0.55"/>
+      <rect x="22" y="103" width="42" height="5" rx="2.5" fill="#86EFAC" fill-opacity="0.3"/>
+    </g>
+
+    <!-- Front Card: Verified Ballot Seal & Check -->
+    <g transform="translate(324 72)">
+      <rect width="144" height="152" rx="16" fill="#0D1911" stroke="#B7F274" stroke-opacity="0.65" stroke-width="1.6"/>
+      <!-- Shield / Ballot Icon -->
+      <path d="M72 24l36 14v28c0 24-15.5 41.5-36 49-20.5-7.5-36-25-36-49V38l36-14Z" fill="#152B1C" stroke="url(#vs-lime)" stroke-width="2"/>
+      <!-- Bold Checkmark -->
+      <path d="M55 68l12 12 24-26" stroke="url(#vs-lime)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Verified Pill -->
+      <rect x="19" y="124" width="106" height="17" rx="8.5" fill="#16301F" stroke="#00E99A" stroke-opacity="0.5"/>
+      <circle cx="30" cy="132.5" r="2.6" fill="#00E99A">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="77" y="136" fill="#D5F995" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="8.5" font-weight="700" text-anchor="middle" letter-spacing="0.7">VOTO VALIDADO</text>
+    </g>
+
+    <!-- Bottom Card Footer -->
+    <path d="M24 248h592" stroke="#B7F274" stroke-opacity="0.18"/>
+    <text x="24" y="276" fill="#F2FCEB" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2.8">VOTASENA</text>
+    <rect x="514" y="259" width="102" height="22" rx="6" fill="#112316" stroke="#2B4E34"/>
+    <text x="565" y="273.5" fill="#B7F274" font-family="'JetBrains Mono','Fira Code',ui-monospace,monospace" font-size="9.5" font-weight="600" text-anchor="middle" letter-spacing="0.8">SENA · VOTE</text>
   </g>
-  <text x="320" y="274" fill="#EFF9E8" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="600" letter-spacing="4" text-anchor="middle">VOTASENA</text>
+
+  <rect x="0.75" y="0.75" width="638.5" height="298.5" rx="19.25" stroke="#243E2B" stroke-width="1.5"/>
 </svg>
